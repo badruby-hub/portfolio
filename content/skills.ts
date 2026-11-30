@@ -15,6 +15,7 @@ export const TECH: Tech[] = [
   { id: "node", name: "Node.js", cat: "backend", usedIn: ["miniapp"] },
   { id: "prisma", name: "Prisma", cat: "backend", usedIn: ["miniapp"] },
   { id: "postgres", name: "PostgreSQL", cat: "backend", usedIn: ["miniapp"] },
+  { id: "docker", name: "Docker", cat: "backend", usedIn: [] },
   { id: "tgwebapp", name: "Telegram WebApp", cat: "product", usedIn: ["miniapp", "groztex"] },
   { id: "git", name: "Git", cat: "product", usedIn: ["moduhaus", "groztex", "miniapp"] },
 ];

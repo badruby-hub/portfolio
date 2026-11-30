@@ -1,10 +1,11 @@
-import { Github, Linkedin, Mail, Send } from "lucide-react";
+import { Github, Linkedin, Mail, Phone, Send } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import { CONTACT } from "@/content/contact";
 
 export default function Contact({ dict }: { dict: any }) {
   const links = [
     { icon: Send, label: "Telegram", href: CONTACT.telegram },
+    { icon: Phone, label: CONTACT.phone, href: CONTACT.phoneHref },
     { icon: Mail, label: "Email", href: `mailto:${CONTACT.email}` },
     { icon: Github, label: "GitHub", href: CONTACT.github },
     { icon: Linkedin, label: "LinkedIn", href: CONTACT.linkedin },

@@ -59,7 +59,7 @@ export default function StackMap({ locale, dict }: { locale: Locale; dict: any }
           ))}
         </div>
 
-        {activeTech && (
+        {activeTech && activeTech.usedIn.length > 0 && (
           <div className="mt-9 max-w-[520px] rounded-xl border border-line bg-bg px-6 py-5">
             <p className="mb-2 font-mono text-xs text-accentDeep">{activeTech.name}</p>
             <p className="text-sm leading-relaxed text-muted">

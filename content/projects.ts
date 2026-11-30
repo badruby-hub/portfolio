@@ -38,7 +38,7 @@ export const PROJECTS: Project[] = [
     id: "groztex",
     name: "Groztex",
     url: "https://groztex.ru",
-    tag: { ru: "Чечня · Крипто-визитка", en: "Chechnya · Crypto business card" },
+    tag: { ru: "Финтех · Сервис обмена USDT", en: "Fintech · USDT exchange service" },
     desc: {
       ru: "Сайт-визитка для обменного пункта: актуальный курс, вся ключевая информация и прямые ссылки на поддержку и бота для заявок.",
       en: "Business-card site for an exchange point: live rate, key info, and direct links to support and a request bot.",

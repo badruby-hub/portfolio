@@ -4,7 +4,6 @@ import StackMap from "@/components/sections/StackMap";
 import ProjectsGrid from "@/components/sections/ProjectsGrid";
 import Services from "@/components/sections/Services";
 import Experience from "@/components/sections/Experience";
-import BeyondDev from "@/components/sections/BeyondDev";
 import Contact from "@/components/sections/Contact";
 import { getDictionary, type Locale } from "@/lib/i18n";
 
@@ -18,7 +17,6 @@ export default function Home({ params }: { params: { locale: Locale } }) {
       <ProjectsGrid locale={params.locale} dict={dict} />
       <Services dict={dict} />
       <Experience dict={dict} />
-      <BeyondDev dict={dict} />
       <Contact dict={dict} />
     </main>
   );
